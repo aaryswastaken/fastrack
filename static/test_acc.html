@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>accelerometer</title>
+    </head>
+    <body>
+	    <div> ola </div>
+	    <div id="data"> data?? </div>
+    </body>
+    <script>
+	let element = document.getElementById("data");
+
+	addEventListener("devicemotion", (event) => {
+		element.innerText = event.acceleration.x
+	})
+    </script>
+</html>
